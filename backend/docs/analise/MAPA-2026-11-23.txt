@@ -1,0 +1,36 @@
+NEXORA - MAPA DO BACKEND
+Base: src/main/java/com/nexora/backend/
+
+BackendApplication.java: 1 arquivo(s)
+administrativo: 27 arquivo(s)
+atendimento: 8 arquivo(s)
+autenticacao: 21 arquivo(s)
+central: 20 arquivo(s)
+cliente: 5 arquivo(s)
+compartilhado: 6 arquivo(s)
+config: 1 arquivo(s)
+contratacao: 7 arquivo(s)
+financeiro: 37 arquivo(s)
+fluxoservico: 3 arquivo(s)
+infraestrutura: 3 arquivo(s)
+motorista: 14 arquivo(s)
+operacional: 30 arquivo(s)
+pedidos: 6 arquivo(s)
+rastreamento: 8 arquivo(s)
+setores: 2 arquivo(s)
+
+FLUXO PRINCIPAL
+HTTP -> SecurityConfig/JwtAuthenticationFilter -> Controller -> Service -> Repository -> PostgreSQL
+Cliente -> contratacao -> financeiro -> pagamento -> ordem de servico -> motorista -> rastreamento
+Central/Operacional/Financeiro -> oficios, atendimentos e comunicacoes compartilhadas
+
+ONDE ALTERAR
+Autenticacao e codigos: autenticacao/
+Autorizacao e CORS: config/SecurityConfig.java e autenticacao/seguranca/
+Uploads e e-mail: infraestrutura/
+Tickets, estornos, lancamentos e painel: financeiro/
+Configuracao: src/main/resources/application.properties
+Testes isolados: src/test/ (perfil test, H2)
+SQLs e registros de aplicacao: database/ (nao executar automaticamente)
+
+Preservada a estrutura por funcionalidade. Nenhuma classe ou tabela foi renomeada.

@@ -1,0 +1,29 @@
+# Dependências e arquivos gerados
+**/node_modules/
+**/.next/
+**/target/
+**/out/
+**/build/
+**/coverage/
+*.tsbuildinfo
+
+# Configurações locais e segredos
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+**/.vercel/
+
+# Arquivos enviados pelos usuários
+**/uploads/
+
+# Editor e logs
+**/.vscode/
+**/.idea/
+*.log
+.DS_Store
+Thumbs.db
+
+# Logs antigos do backend
+/backend/docs/historico/logs/

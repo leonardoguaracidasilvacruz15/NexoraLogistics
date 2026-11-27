@@ -1,0 +1,25 @@
+NEXORA - AJUSTES DE INTEGRAÇÃO DO FRONTEND OPERACIONAL
+
+Arquivos completos preservam a interface enviada. Coloque cada TSX na pasta onde o arquivo original já se encontra (substitua-o após backup).
+- SetoresOperacional.tsx corresponde ao upload SetoresOperacional(2).tsx.
+- OcorrenciasOperacional.tsx corresponde ao upload OcorrenciasOperacional(1).tsx.
+- perfilsetoroper.tsx é o componente principal do perfil.
+
+Na raiz do Next.js, use .env.local com:
+NEXT_PUBLIC_API_BASE_URL=http://localhost:8080/api
+Reinicie o Next.js após alterar a variável.
+
+O que foi ajustado:
+- API base padronizada com /api.
+- Inclusão de Bearer JWT nas chamadas que estavam sem autenticação.
+- URLs absolutas de Ofícios e Ocorrências passaram a usar API base configurável.
+- Menu Reboques corrigido para /PerfilSetorOper/reboques.
+
+O que AINDA DEPENDE DO BACKEND REAL:
+- Confirmar que os Controllers Java disponibilizam os endpoints usados nos TSX.
+- Confirmar o formato dos JSONs e permissões para cada rota.
+- Testar JWT de Operacional e fluxo real de acionamento, ocorrências, monitoramento e ofícios.
+- Endpoint de perfil/notificações do cabeçalho continua opcional, pois não foi fornecido.
+- Não foram feitos testes E2E e nem build com as dependências reais do seu projeto.
+
+Não altere as regras de segurança para tornar endpoints públicos. Teste com um JWT válido.

@@ -1,0 +1,1793 @@
+[
+  {
+    "arquivo": "src/main/java/com/nexora/backend/administrativo/auditoria/AdminAuditoriaController.java",
+    "pacote": "com.nexora.backend.administrativo.auditoria",
+    "linhas": 54,
+    "controller": true,
+    "service": false,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/administrativo/auditoria/AdminAuditoriaResponse.java",
+    "pacote": "com.nexora.backend.administrativo.auditoria",
+    "linhas": 17,
+    "controller": false,
+    "service": false,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/administrativo/auditoria/AdminAuditoriaService.java",
+    "pacote": "com.nexora.backend.administrativo.auditoria",
+    "linhas": 116,
+    "controller": false,
+    "service": true,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/administrativo/auditoria/Auditoria.java",
+    "pacote": "com.nexora.backend.administrativo.auditoria",
+    "linhas": 94,
+    "controller": false,
+    "service": false,
+    "entity": true,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/administrativo/auditoria/AuditoriaRegistroService.java",
+    "pacote": "com.nexora.backend.administrativo.auditoria",
+    "linhas": 57,
+    "controller": false,
+    "service": true,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/administrativo/auditoria/AuditoriaRepository.java",
+    "pacote": "com.nexora.backend.administrativo.auditoria",
+    "linhas": 29,
+    "controller": false,
+    "service": false,
+    "entity": false,
+    "repository": true
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/administrativo/candidatos/AdminCandidatoRequest.java",
+    "pacote": "com.nexora.backend.administrativo.candidatos",
+    "linhas": 40,
+    "controller": false,
+    "service": false,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/administrativo/candidatos/AdminCandidatoResponse.java",
+    "pacote": "com.nexora.backend.administrativo.candidatos",
+    "linhas": 34,
+    "controller": false,
+    "service": false,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/administrativo/candidatos/AdminCandidatosController.java",
+    "pacote": "com.nexora.backend.administrativo.candidatos",
+    "linhas": 153,
+    "controller": true,
+    "service": false,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/administrativo/candidatos/AdminCandidatosService.java",
+    "pacote": "com.nexora.backend.administrativo.candidatos",
+    "linhas": 263,
+    "controller": false,
+    "service": true,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/administrativo/candidatos/Candidato.java",
+    "pacote": "com.nexora.backend.administrativo.candidatos",
+    "linhas": 70,
+    "controller": false,
+    "service": false,
+    "entity": true,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/administrativo/candidatos/CandidatoArquivoService.java",
+    "pacote": "com.nexora.backend.administrativo.candidatos",
+    "linhas": 163,
+    "controller": false,
+    "service": true,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/administrativo/candidatos/CandidatoRepository.java",
+    "pacote": "com.nexora.backend.administrativo.candidatos",
+    "linhas": 15,
+    "controller": false,
+    "service": false,
+    "entity": false,
+    "repository": true
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/administrativo/colaboradores/AdminColaboradoresController.java",
+    "pacote": "com.nexora.backend.administrativo.colaboradores",
+    "linhas": 78,
+    "controller": true,
+    "service": false,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/administrativo/colaboradores/AdminColaboradoresService.java",
+    "pacote": "com.nexora.backend.administrativo.colaboradores",
+    "linhas": 195,
+    "controller": false,
+    "service": true,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/administrativo/colaboradores/AdminColaboradorRequest.java",
+    "pacote": "com.nexora.backend.administrativo.colaboradores",
+    "linhas": 30,
+    "controller": false,
+    "service": false,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/administrativo/colaboradores/AdminColaboradorResponse.java",
+    "pacote": "com.nexora.backend.administrativo.colaboradores",
+    "linhas": 18,
+    "controller": false,
+    "service": false,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/administrativo/controller/AdminOficiosController.java",
+    "pacote": "com.nexora.backend.administrativo.controller",
+    "linhas": 48,
+    "controller": true,
+    "service": false,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/administrativo/dto/AdminOficioRequest.java",
+    "pacote": "com.nexora.backend.administrativo.dto",
+    "linhas": 8,
+    "controller": false,
+    "service": false,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/administrativo/dto/AdminOficioResponse.java",
+    "pacote": "com.nexora.backend.administrativo.dto",
+    "linhas": 30,
+    "controller": false,
+    "service": false,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/administrativo/indicadores/AdminIndicadoresController.java",
+    "pacote": "com.nexora.backend.administrativo.indicadores",
+    "linhas": 28,
+    "controller": true,
+    "service": false,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/administrativo/indicadores/AdminIndicadoresResponse.java",
+    "pacote": "com.nexora.backend.administrativo.indicadores",
+    "linhas": 29,
+    "controller": false,
+    "service": false,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/administrativo/indicadores/AdminIndicadoresService.java",
+    "pacote": "com.nexora.backend.administrativo.indicadores",
+    "linhas": 129,
+    "controller": false,
+    "service": true,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/administrativo/service/AdminOficiosService.java",
+    "pacote": "com.nexora.backend.administrativo.service",
+    "linhas": 118,
+    "controller": false,
+    "service": true,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/administrativo/setores/AdminSetoresController.java",
+    "pacote": "com.nexora.backend.administrativo.setores",
+    "linhas": 64,
+    "controller": true,
+    "service": false,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/administrativo/setores/AdminSetoresService.java",
+    "pacote": "com.nexora.backend.administrativo.setores",
+    "linhas": 121,
+    "controller": false,
+    "service": true,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/administrativo/setores/AdminSetorResponse.java",
+    "pacote": "com.nexora.backend.administrativo.setores",
+    "linhas": 77,
+    "controller": false,
+    "service": false,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/atendimento/Atendimento.java",
+    "pacote": "com.nexora.backend.atendimento",
+    "linhas": 137,
+    "controller": false,
+    "service": false,
+    "entity": true,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/atendimento/AtendimentoArquivoService.java",
+    "pacote": "com.nexora.backend.atendimento",
+    "linhas": 356,
+    "controller": false,
+    "service": true,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/atendimento/AtendimentoController.java",
+    "pacote": "com.nexora.backend.atendimento",
+    "linhas": 342,
+    "controller": true,
+    "service": false,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/atendimento/AtendimentoRepository.java",
+    "pacote": "com.nexora.backend.atendimento",
+    "linhas": 41,
+    "controller": false,
+    "service": false,
+    "entity": false,
+    "repository": true
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/atendimento/AtendimentoRequest.java",
+    "pacote": "com.nexora.backend.atendimento",
+    "linhas": 113,
+    "controller": false,
+    "service": false,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/atendimento/AtendimentoResponse.java",
+    "pacote": "com.nexora.backend.atendimento",
+    "linhas": 90,
+    "controller": false,
+    "service": false,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/atendimento/AtendimentoService.java",
+    "pacote": "com.nexora.backend.atendimento",
+    "linhas": 158,
+    "controller": false,
+    "service": true,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/atendimento/MotoristaAtendimentoController.java",
+    "pacote": "com.nexora.backend.atendimento",
+    "linhas": 352,
+    "controller": true,
+    "service": false,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/autenticacao/controller/PerfilAutenticadoController.java",
+    "pacote": "com.nexora.backend.autenticacao.controller",
+    "linhas": 27,
+    "controller": true,
+    "service": false,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/autenticacao/controller/UsuarioAuthController.java",
+    "pacote": "com.nexora.backend.autenticacao.controller",
+    "linhas": 162,
+    "controller": true,
+    "service": false,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/autenticacao/controller/VerificacaoController.java",
+    "pacote": "com.nexora.backend.autenticacao.controller",
+    "linhas": 797,
+    "controller": true,
+    "service": false,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/autenticacao/dto/LoginRequest.java",
+    "pacote": "com.nexora.backend.autenticacao.dto",
+    "linhas": 15,
+    "controller": false,
+    "service": false,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/autenticacao/dto/VerificacaoComPinRequest.java",
+    "pacote": "com.nexora.backend.autenticacao.dto",
+    "linhas": 20,
+    "controller": false,
+    "service": false,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/autenticacao/dto/VerificacaoUsuarioRequest.java",
+    "pacote": "com.nexora.backend.autenticacao.dto",
+    "linhas": 20,
+    "controller": false,
+    "service": false,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/autenticacao/model/CodigoVerificacao.java",
+    "pacote": "com.nexora.backend.autenticacao.model",
+    "linhas": 72,
+    "controller": false,
+    "service": false,
+    "entity": true,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/autenticacao/model/PinSeguranca.java",
+    "pacote": "com.nexora.backend.autenticacao.model",
+    "linhas": 137,
+    "controller": false,
+    "service": false,
+    "entity": true,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/autenticacao/model/TentativaVerificacao.java",
+    "pacote": "com.nexora.backend.autenticacao.model",
+    "linhas": 63,
+    "controller": false,
+    "service": false,
+    "entity": true,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/autenticacao/model/UsuarioAuth.java",
+    "pacote": "com.nexora.backend.autenticacao.model",
+    "linhas": 91,
+    "controller": false,
+    "service": false,
+    "entity": true,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/autenticacao/repository/CodigoVerificacaoRepository.java",
+    "pacote": "com.nexora.backend.autenticacao.repository",
+    "linhas": 47,
+    "controller": false,
+    "service": false,
+    "entity": false,
+    "repository": true
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/autenticacao/repository/PinSegurancaRepository.java",
+    "pacote": "com.nexora.backend.autenticacao.repository",
+    "linhas": 33,
+    "controller": false,
+    "service": false,
+    "entity": false,
+    "repository": true
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/autenticacao/repository/TentativaVerificacaoRepository.java",
+    "pacote": "com.nexora.backend.autenticacao.repository",
+    "linhas": 17,
+    "controller": false,
+    "service": false,
+    "entity": false,
+    "repository": true
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/autenticacao/repository/UsuarioAuthRepository.java",
+    "pacote": "com.nexora.backend.autenticacao.repository",
+    "linhas": 12,
+    "controller": false,
+    "service": false,
+    "entity": false,
+    "repository": true
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/autenticacao/seguranca/JwtAuthenticationFilter.java",
+    "pacote": "com.nexora.backend.autenticacao.seguranca",
+    "linhas": 64,
+    "controller": false,
+    "service": false,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/autenticacao/seguranca/SetorAutenticadoService.java",
+    "pacote": "com.nexora.backend.autenticacao.seguranca",
+    "linhas": 57,
+    "controller": false,
+    "service": true,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/autenticacao/service/CodigoVerificacaoService.java",
+    "pacote": "com.nexora.backend.autenticacao.service",
+    "linhas": 255,
+    "controller": false,
+    "service": true,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/autenticacao/service/JwtService.java",
+    "pacote": "com.nexora.backend.autenticacao.service",
+    "linhas": 168,
+    "controller": false,
+    "service": true,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/autenticacao/service/PinSegurancaService.java",
+    "pacote": "com.nexora.backend.autenticacao.service",
+    "linhas": 261,
+    "controller": false,
+    "service": true,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/autenticacao/service/TentativaVerificacaoService.java",
+    "pacote": "com.nexora.backend.autenticacao.service",
+    "linhas": 77,
+    "controller": false,
+    "service": true,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/autenticacao/service/UsuarioAuthService.java",
+    "pacote": "com.nexora.backend.autenticacao.service",
+    "linhas": 90,
+    "controller": false,
+    "service": true,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/BackendApplication.java",
+    "pacote": "com.nexora.backend",
+    "linhas": 25,
+    "controller": false,
+    "service": false,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/central/controller/CentralClienteController.java",
+    "pacote": "com.nexora.backend.central.controller",
+    "linhas": 36,
+    "controller": true,
+    "service": false,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/central/controller/CentralMotoristaController.java",
+    "pacote": "com.nexora.backend.central.controller",
+    "linhas": 36,
+    "controller": true,
+    "service": false,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/central/controller/CentralOcorrenciasController.java",
+    "pacote": "com.nexora.backend.central.controller",
+    "linhas": 54,
+    "controller": true,
+    "service": false,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/central/controller/CentralOficiosController.java",
+    "pacote": "com.nexora.backend.central.controller",
+    "linhas": 48,
+    "controller": true,
+    "service": false,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/central/controller/CentralSetoresController.java",
+    "pacote": "com.nexora.backend.central.controller",
+    "linhas": 58,
+    "controller": true,
+    "service": false,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/central/dto/CentralClienteAtendimentoResponse.java",
+    "pacote": "com.nexora.backend.central.dto",
+    "linhas": 17,
+    "controller": false,
+    "service": false,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/central/dto/CentralClienteRespostaRequest.java",
+    "pacote": "com.nexora.backend.central.dto",
+    "linhas": 5,
+    "controller": false,
+    "service": false,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/central/dto/CentralMotoristaAtendimentoResponse.java",
+    "pacote": "com.nexora.backend.central.dto",
+    "linhas": 17,
+    "controller": false,
+    "service": false,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/central/dto/CentralMotoristaRespostaRequest.java",
+    "pacote": "com.nexora.backend.central.dto",
+    "linhas": 5,
+    "controller": false,
+    "service": false,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/central/dto/CentralOcorrenciaRequest.java",
+    "pacote": "com.nexora.backend.central.dto",
+    "linhas": 12,
+    "controller": false,
+    "service": false,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/central/dto/CentralOcorrenciaResponse.java",
+    "pacote": "com.nexora.backend.central.dto",
+    "linhas": 24,
+    "controller": false,
+    "service": false,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/central/dto/CentralOficioRequest.java",
+    "pacote": "com.nexora.backend.central.dto",
+    "linhas": 8,
+    "controller": false,
+    "service": false,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/central/dto/CentralOficioResponse.java",
+    "pacote": "com.nexora.backend.central.dto",
+    "linhas": 30,
+    "controller": false,
+    "service": false,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/central/dto/CentralSetorRequest.java",
+    "pacote": "com.nexora.backend.central.dto",
+    "linhas": 9,
+    "controller": false,
+    "service": false,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/central/dto/CentralSetorResponse.java",
+    "pacote": "com.nexora.backend.central.dto",
+    "linhas": 25,
+    "controller": false,
+    "service": false,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/central/service/CentralClienteService.java",
+    "pacote": "com.nexora.backend.central.service",
+    "linhas": 125,
+    "controller": false,
+    "service": true,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/central/service/CentralMotoristaService.java",
+    "pacote": "com.nexora.backend.central.service",
+    "linhas": 129,
+    "controller": false,
+    "service": true,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/central/service/CentralOcorrenciasService.java",
+    "pacote": "com.nexora.backend.central.service",
+    "linhas": 209,
+    "controller": false,
+    "service": true,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/central/service/CentralOficiosService.java",
+    "pacote": "com.nexora.backend.central.service",
+    "linhas": 115,
+    "controller": false,
+    "service": true,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/central/service/CentralSetoresService.java",
+    "pacote": "com.nexora.backend.central.service",
+    "linhas": 128,
+    "controller": false,
+    "service": true,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/cliente/cadastro/CadastroClienteController.java",
+    "pacote": "com.nexora.backend.cliente.cadastro",
+    "linhas": 38,
+    "controller": true,
+    "service": false,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/cliente/cadastro/CadastroClienteRequest.java",
+    "pacote": "com.nexora.backend.cliente.cadastro",
+    "linhas": 129,
+    "controller": false,
+    "service": false,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/cliente/cadastro/CadastroClienteService.java",
+    "pacote": "com.nexora.backend.cliente.cadastro",
+    "linhas": 272,
+    "controller": false,
+    "service": true,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/cliente/cadastro/Cliente.java",
+    "pacote": "com.nexora.backend.cliente.cadastro",
+    "linhas": 188,
+    "controller": false,
+    "service": false,
+    "entity": true,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/cliente/cadastro/ClienteRepository.java",
+    "pacote": "com.nexora.backend.cliente.cadastro",
+    "linhas": 14,
+    "controller": false,
+    "service": false,
+    "entity": false,
+    "repository": true
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/compartilhado/atendimento/AtendimentoEvento.java",
+    "pacote": "com.nexora.backend.compartilhado.atendimento",
+    "linhas": 61,
+    "controller": false,
+    "service": false,
+    "entity": true,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/compartilhado/atendimento/AtendimentoEventoRepository.java",
+    "pacote": "com.nexora.backend.compartilhado.atendimento",
+    "linhas": 13,
+    "controller": false,
+    "service": false,
+    "entity": false,
+    "repository": true
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/compartilhado/comunicacao/ComunicacaoCompatibilidadeController.java",
+    "pacote": "com.nexora.backend.compartilhado.comunicacao",
+    "linhas": 74,
+    "controller": true,
+    "service": false,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/compartilhado/excecao/GlobalExceptionHandler.java",
+    "pacote": "com.nexora.backend.compartilhado.excecao",
+    "linhas": 79,
+    "controller": true,
+    "service": false,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/compartilhado/oficio/Oficio.java",
+    "pacote": "com.nexora.backend.compartilhado.oficio",
+    "linhas": 113,
+    "controller": false,
+    "service": false,
+    "entity": true,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/compartilhado/oficio/OficioRepository.java",
+    "pacote": "com.nexora.backend.compartilhado.oficio",
+    "linhas": 10,
+    "controller": false,
+    "service": false,
+    "entity": false,
+    "repository": true
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/config/SecurityConfig.java",
+    "pacote": "com.nexora.backend.config",
+    "linhas": 110,
+    "controller": false,
+    "service": false,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/contratacao/Contratacao.java",
+    "pacote": "com.nexora.backend.contratacao",
+    "linhas": 383,
+    "controller": false,
+    "service": false,
+    "entity": true,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/contratacao/ContratacaoController.java",
+    "pacote": "com.nexora.backend.contratacao",
+    "linhas": 85,
+    "controller": true,
+    "service": false,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/contratacao/ContratacaoRepository.java",
+    "pacote": "com.nexora.backend.contratacao",
+    "linhas": 49,
+    "controller": false,
+    "service": false,
+    "entity": false,
+    "repository": true
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/contratacao/ContratacaoRequest.java",
+    "pacote": "com.nexora.backend.contratacao",
+    "linhas": 206,
+    "controller": false,
+    "service": false,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/contratacao/ContratacaoResponse.java",
+    "pacote": "com.nexora.backend.contratacao",
+    "linhas": 226,
+    "controller": false,
+    "service": false,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/contratacao/ContratacaoService.java",
+    "pacote": "com.nexora.backend.contratacao",
+    "linhas": 238,
+    "controller": false,
+    "service": true,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/contratacao/PagamentoSimuladoController.java",
+    "pacote": "com.nexora.backend.contratacao",
+    "linhas": 48,
+    "controller": true,
+    "service": false,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/financeiro/controller/FinanceiroClientesController.java",
+    "pacote": "com.nexora.backend.financeiro.controller",
+    "linhas": 34,
+    "controller": true,
+    "service": false,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/financeiro/controller/FinanceiroController.java",
+    "pacote": "com.nexora.backend.financeiro.controller",
+    "linhas": 82,
+    "controller": true,
+    "service": false,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/financeiro/controller/FinanceiroMotoristasController.java",
+    "pacote": "com.nexora.backend.financeiro.controller",
+    "linhas": 40,
+    "controller": true,
+    "service": false,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/financeiro/controller/FinanceiroOficiosController.java",
+    "pacote": "com.nexora.backend.financeiro.controller",
+    "linhas": 48,
+    "controller": true,
+    "service": false,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/financeiro/controller/FinanceiroSetoresController.java",
+    "pacote": "com.nexora.backend.financeiro.controller",
+    "linhas": 58,
+    "controller": true,
+    "service": false,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/financeiro/dto/DefinirValorRequest.java",
+    "pacote": "com.nexora.backend.financeiro.dto",
+    "linhas": 5,
+    "controller": false,
+    "service": false,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/financeiro/dto/FinanceiroClienteResponse.java",
+    "pacote": "com.nexora.backend.financeiro.dto",
+    "linhas": 78,
+    "controller": false,
+    "service": false,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/financeiro/dto/FinanceiroContratacaoResponse.java",
+    "pacote": "com.nexora.backend.financeiro.dto",
+    "linhas": 225,
+    "controller": false,
+    "service": false,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/financeiro/dto/FinanceiroMotoristaDetalheResponse.java",
+    "pacote": "com.nexora.backend.financeiro.dto",
+    "linhas": 35,
+    "controller": false,
+    "service": false,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/financeiro/dto/FinanceiroMotoristaResponse.java",
+    "pacote": "com.nexora.backend.financeiro.dto",
+    "linhas": 120,
+    "controller": false,
+    "service": false,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/financeiro/dto/FinanceiroOficioRequest.java",
+    "pacote": "com.nexora.backend.financeiro.dto",
+    "linhas": 8,
+    "controller": false,
+    "service": false,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/financeiro/dto/FinanceiroOficioResponse.java",
+    "pacote": "com.nexora.backend.financeiro.dto",
+    "linhas": 30,
+    "controller": false,
+    "service": false,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/financeiro/dto/FinanceiroRequest.java",
+    "pacote": "com.nexora.backend.financeiro.dto",
+    "linhas": 52,
+    "controller": false,
+    "service": false,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/financeiro/dto/FinanceiroResponse.java",
+    "pacote": "com.nexora.backend.financeiro.dto",
+    "linhas": 43,
+    "controller": false,
+    "service": false,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/financeiro/dto/FinanceiroSetorRequest.java",
+    "pacote": "com.nexora.backend.financeiro.dto",
+    "linhas": 9,
+    "controller": false,
+    "service": false,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/financeiro/dto/FinanceiroSetorResponse.java",
+    "pacote": "com.nexora.backend.financeiro.dto",
+    "linhas": 25,
+    "controller": false,
+    "service": false,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/financeiro/estornos/Estorno.java",
+    "pacote": "com.nexora.backend.financeiro.estornos",
+    "linhas": 20,
+    "controller": false,
+    "service": false,
+    "entity": true,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/financeiro/estornos/EstornoController.java",
+    "pacote": "com.nexora.backend.financeiro.estornos",
+    "linhas": 22,
+    "controller": true,
+    "service": false,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/financeiro/estornos/EstornoRepository.java",
+    "pacote": "com.nexora.backend.financeiro.estornos",
+    "linhas": 9,
+    "controller": false,
+    "service": false,
+    "entity": false,
+    "repository": true
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/financeiro/estornos/EstornoService.java",
+    "pacote": "com.nexora.backend.financeiro.estornos",
+    "linhas": 118,
+    "controller": false,
+    "service": true,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/financeiro/lancamentos/LancamentoFinanceiro.java",
+    "pacote": "com.nexora.backend.financeiro.lancamentos",
+    "linhas": 21,
+    "controller": false,
+    "service": false,
+    "entity": true,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/financeiro/lancamentos/LancamentoFinanceiroRepository.java",
+    "pacote": "com.nexora.backend.financeiro.lancamentos",
+    "linhas": 7,
+    "controller": false,
+    "service": false,
+    "entity": false,
+    "repository": true
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/financeiro/lancamentos/LancamentoFinanceiroService.java",
+    "pacote": "com.nexora.backend.financeiro.lancamentos",
+    "linhas": 110,
+    "controller": false,
+    "service": true,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/financeiro/lancamentos/RelatoriosFinanceirosController.java",
+    "pacote": "com.nexora.backend.financeiro.lancamentos",
+    "linhas": 18,
+    "controller": true,
+    "service": false,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/financeiro/painel/PainelFinanceiroController.java",
+    "pacote": "com.nexora.backend.financeiro.painel",
+    "linhas": 9,
+    "controller": true,
+    "service": false,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/financeiro/painel/PainelFinanceiroService.java",
+    "pacote": "com.nexora.backend.financeiro.painel",
+    "linhas": 51,
+    "controller": false,
+    "service": true,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/financeiro/service/FinanceiroClientesService.java",
+    "pacote": "com.nexora.backend.financeiro.service",
+    "linhas": 82,
+    "controller": false,
+    "service": true,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/financeiro/service/FinanceiroMotoristasService.java",
+    "pacote": "com.nexora.backend.financeiro.service",
+    "linhas": 198,
+    "controller": false,
+    "service": true,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/financeiro/service/FinanceiroOficiosService.java",
+    "pacote": "com.nexora.backend.financeiro.service",
+    "linhas": 116,
+    "controller": false,
+    "service": true,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/financeiro/service/FinanceiroService.java",
+    "pacote": "com.nexora.backend.financeiro.service",
+    "linhas": 394,
+    "controller": false,
+    "service": true,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/financeiro/service/FinanceiroSetoresService.java",
+    "pacote": "com.nexora.backend.financeiro.service",
+    "linhas": 129,
+    "controller": false,
+    "service": true,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/financeiro/tickets/MensagemTicketFinanceiro.java",
+    "pacote": "com.nexora.backend.financeiro.tickets",
+    "linhas": 14,
+    "controller": false,
+    "service": false,
+    "entity": true,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/financeiro/tickets/MensagemTicketFinanceiroRepository.java",
+    "pacote": "com.nexora.backend.financeiro.tickets",
+    "linhas": 8,
+    "controller": false,
+    "service": false,
+    "entity": false,
+    "repository": true
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/financeiro/tickets/TicketFinanceiro.java",
+    "pacote": "com.nexora.backend.financeiro.tickets",
+    "linhas": 17,
+    "controller": false,
+    "service": false,
+    "entity": true,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/financeiro/tickets/TicketFinanceiroController.java",
+    "pacote": "com.nexora.backend.financeiro.tickets",
+    "linhas": 19,
+    "controller": true,
+    "service": false,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/financeiro/tickets/TicketFinanceiroRepository.java",
+    "pacote": "com.nexora.backend.financeiro.tickets",
+    "linhas": 13,
+    "controller": false,
+    "service": false,
+    "entity": false,
+    "repository": true
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/financeiro/tickets/TicketFinanceiroService.java",
+    "pacote": "com.nexora.backend.financeiro.tickets",
+    "linhas": 107,
+    "controller": false,
+    "service": true,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/fluxoservico/EtapaServico.java",
+    "pacote": "com.nexora.backend.fluxoservico",
+    "linhas": 94,
+    "controller": false,
+    "service": false,
+    "entity": true,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/fluxoservico/EtapaServicoRepository.java",
+    "pacote": "com.nexora.backend.fluxoservico",
+    "linhas": 16,
+    "controller": false,
+    "service": false,
+    "entity": false,
+    "repository": true
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/fluxoservico/EtapaServicoService.java",
+    "pacote": "com.nexora.backend.fluxoservico",
+    "linhas": 151,
+    "controller": false,
+    "service": true,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/infraestrutura/armazenamento/LocalStorageService.java",
+    "pacote": "com.nexora.backend.infraestrutura.armazenamento",
+    "linhas": 103,
+    "controller": false,
+    "service": true,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/infraestrutura/armazenamento/StorageService.java",
+    "pacote": "com.nexora.backend.infraestrutura.armazenamento",
+    "linhas": 20,
+    "controller": false,
+    "service": false,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/infraestrutura/email/EmailService.java",
+    "pacote": "com.nexora.backend.infraestrutura.email",
+    "linhas": 112,
+    "controller": false,
+    "service": true,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/motorista/cadastro/CadastroMotoristaController.java",
+    "pacote": "com.nexora.backend.motorista.cadastro",
+    "linhas": 79,
+    "controller": true,
+    "service": false,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/motorista/cadastro/CadastroMotoristaRepository.java",
+    "pacote": "com.nexora.backend.motorista.cadastro",
+    "linhas": 18,
+    "controller": false,
+    "service": false,
+    "entity": false,
+    "repository": true
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/motorista/cadastro/CadastroMotoristaRequest.java",
+    "pacote": "com.nexora.backend.motorista.cadastro",
+    "linhas": 168,
+    "controller": false,
+    "service": false,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/motorista/cadastro/CadastroMotoristaService.java",
+    "pacote": "com.nexora.backend.motorista.cadastro",
+    "linhas": 391,
+    "controller": false,
+    "service": true,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/motorista/cadastro/Motorista.java",
+    "pacote": "com.nexora.backend.motorista.cadastro",
+    "linhas": 263,
+    "controller": false,
+    "service": false,
+    "entity": true,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/motorista/servicos/MotoristaViagemController.java",
+    "pacote": "com.nexora.backend.motorista.servicos",
+    "linhas": 118,
+    "controller": true,
+    "service": false,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/motorista/servicos/MotoristaViagemService.java",
+    "pacote": "com.nexora.backend.motorista.servicos",
+    "linhas": 114,
+    "controller": false,
+    "service": true,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/motorista/servicos/Servicos.java",
+    "pacote": "com.nexora.backend.motorista.servicos",
+    "linhas": 108,
+    "controller": false,
+    "service": false,
+    "entity": true,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/motorista/servicos/ServicosController.java",
+    "pacote": "com.nexora.backend.motorista.servicos",
+    "linhas": 115,
+    "controller": true,
+    "service": false,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/motorista/servicos/ServicosRepository.java",
+    "pacote": "com.nexora.backend.motorista.servicos",
+    "linhas": 50,
+    "controller": false,
+    "service": false,
+    "entity": false,
+    "repository": true
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/motorista/servicos/ServicosRequest.java",
+    "pacote": "com.nexora.backend.motorista.servicos",
+    "linhas": 22,
+    "controller": false,
+    "service": false,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/motorista/servicos/ServicosResponse.java",
+    "pacote": "com.nexora.backend.motorista.servicos",
+    "linhas": 171,
+    "controller": false,
+    "service": false,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/motorista/servicos/ServicosService.java",
+    "pacote": "com.nexora.backend.motorista.servicos",
+    "linhas": 172,
+    "controller": false,
+    "service": true,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/motorista/servicos/ViagemResponse.java",
+    "pacote": "com.nexora.backend.motorista.servicos",
+    "linhas": 296,
+    "controller": false,
+    "service": false,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/operacional/ComunicacaoSetor.java",
+    "pacote": "com.nexora.backend.operacional",
+    "linhas": 87,
+    "controller": false,
+    "service": false,
+    "entity": true,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/operacional/ComunicacaoSetorRepository.java",
+    "pacote": "com.nexora.backend.operacional",
+    "linhas": 21,
+    "controller": false,
+    "service": false,
+    "entity": false,
+    "repository": true
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/operacional/controller/OperacionalMonitoramentoController.java",
+    "pacote": "com.nexora.backend.operacional.controller",
+    "linhas": 43,
+    "controller": true,
+    "service": false,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/operacional/controller/OperacionalMotoristasController.java",
+    "pacote": "com.nexora.backend.operacional.controller",
+    "linhas": 73,
+    "controller": true,
+    "service": false,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/operacional/controller/OperacionalOcorrenciasController.java",
+    "pacote": "com.nexora.backend.operacional.controller",
+    "linhas": 124,
+    "controller": true,
+    "service": false,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/operacional/controller/OperacionalOficiosController.java",
+    "pacote": "com.nexora.backend.operacional.controller",
+    "linhas": 48,
+    "controller": true,
+    "service": false,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/operacional/controller/OperacionalReboquesController.java",
+    "pacote": "com.nexora.backend.operacional.controller",
+    "linhas": 125,
+    "controller": true,
+    "service": false,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/operacional/controller/OperacionalServicosController.java",
+    "pacote": "com.nexora.backend.operacional.controller",
+    "linhas": 62,
+    "controller": true,
+    "service": false,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/operacional/controller/OperacionalSetoresController.java",
+    "pacote": "com.nexora.backend.operacional.controller",
+    "linhas": 58,
+    "controller": true,
+    "service": false,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/operacional/dto/OperacionalMonitoramentoResponse.java",
+    "pacote": "com.nexora.backend.operacional.dto",
+    "linhas": 128,
+    "controller": false,
+    "service": false,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/operacional/dto/OperacionalMotoristaResponse.java",
+    "pacote": "com.nexora.backend.operacional.dto",
+    "linhas": 164,
+    "controller": false,
+    "service": false,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/operacional/dto/OperacionalOcorrenciaAcaoRequest.java",
+    "pacote": "com.nexora.backend.operacional.dto",
+    "linhas": 13,
+    "controller": false,
+    "service": false,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/operacional/dto/OperacionalOcorrenciaRequest.java",
+    "pacote": "com.nexora.backend.operacional.dto",
+    "linhas": 8,
+    "controller": false,
+    "service": false,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/operacional/dto/OperacionalOcorrenciaResponse.java",
+    "pacote": "com.nexora.backend.operacional.dto",
+    "linhas": 53,
+    "controller": false,
+    "service": false,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/operacional/dto/OperacionalOficioRequest.java",
+    "pacote": "com.nexora.backend.operacional.dto",
+    "linhas": 8,
+    "controller": false,
+    "service": false,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/operacional/dto/OperacionalOficioResponse.java",
+    "pacote": "com.nexora.backend.operacional.dto",
+    "linhas": 30,
+    "controller": false,
+    "service": false,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/operacional/dto/OperacionalReboqueRequest.java",
+    "pacote": "com.nexora.backend.operacional.dto",
+    "linhas": 13,
+    "controller": false,
+    "service": false,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/operacional/dto/OperacionalReboqueResponse.java",
+    "pacote": "com.nexora.backend.operacional.dto",
+    "linhas": 73,
+    "controller": false,
+    "service": false,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/operacional/dto/OperacionalServicoResponse.java",
+    "pacote": "com.nexora.backend.operacional.dto",
+    "linhas": 263,
+    "controller": false,
+    "service": false,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/operacional/dto/OperacionalSetorRequest.java",
+    "pacote": "com.nexora.backend.operacional.dto",
+    "linhas": 9,
+    "controller": false,
+    "service": false,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/operacional/dto/OperacionalSetorResponse.java",
+    "pacote": "com.nexora.backend.operacional.dto",
+    "linhas": 25,
+    "controller": false,
+    "service": false,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/operacional/Reboque.java",
+    "pacote": "com.nexora.backend.operacional",
+    "linhas": 121,
+    "controller": false,
+    "service": false,
+    "entity": true,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/operacional/ReboqueRepository.java",
+    "pacote": "com.nexora.backend.operacional",
+    "linhas": 33,
+    "controller": false,
+    "service": false,
+    "entity": false,
+    "repository": true
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/operacional/service/OperacionalMonitoramentoService.java",
+    "pacote": "com.nexora.backend.operacional.service",
+    "linhas": 138,
+    "controller": false,
+    "service": true,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/operacional/service/OperacionalMotoristasService.java",
+    "pacote": "com.nexora.backend.operacional.service",
+    "linhas": 187,
+    "controller": false,
+    "service": true,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/operacional/service/OperacionalOcorrenciasService.java",
+    "pacote": "com.nexora.backend.operacional.service",
+    "linhas": 331,
+    "controller": false,
+    "service": true,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/operacional/service/OperacionalOficiosService.java",
+    "pacote": "com.nexora.backend.operacional.service",
+    "linhas": 117,
+    "controller": false,
+    "service": true,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/operacional/service/OperacionalReboquesService.java",
+    "pacote": "com.nexora.backend.operacional.service",
+    "linhas": 348,
+    "controller": false,
+    "service": true,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/operacional/service/OperacionalServicosService.java",
+    "pacote": "com.nexora.backend.operacional.service",
+    "linhas": 162,
+    "controller": false,
+    "service": true,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/operacional/service/OperacionalSetoresService.java",
+    "pacote": "com.nexora.backend.operacional.service",
+    "linhas": 129,
+    "controller": false,
+    "service": true,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/pedidos/Pedido.java",
+    "pacote": "com.nexora.backend.pedidos",
+    "linhas": 140,
+    "controller": false,
+    "service": false,
+    "entity": true,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/pedidos/PedidoController.java",
+    "pacote": "com.nexora.backend.pedidos",
+    "linhas": 106,
+    "controller": true,
+    "service": false,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/pedidos/PedidoRepository.java",
+    "pacote": "com.nexora.backend.pedidos",
+    "linhas": 26,
+    "controller": false,
+    "service": false,
+    "entity": false,
+    "repository": true
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/pedidos/PedidoRequest.java",
+    "pacote": "com.nexora.backend.pedidos",
+    "linhas": 18,
+    "controller": false,
+    "service": false,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/pedidos/PedidoResponse.java",
+    "pacote": "com.nexora.backend.pedidos",
+    "linhas": 183,
+    "controller": false,
+    "service": false,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/pedidos/PedidoService.java",
+    "pacote": "com.nexora.backend.pedidos",
+    "linhas": 381,
+    "controller": false,
+    "service": true,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/rastreamento/LocalizacaoService.java",
+    "pacote": "com.nexora.backend.rastreamento",
+    "linhas": 59,
+    "controller": false,
+    "service": true,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/rastreamento/Rastreamento.java",
+    "pacote": "com.nexora.backend.rastreamento",
+    "linhas": 104,
+    "controller": false,
+    "service": false,
+    "entity": true,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/rastreamento/RastreamentoClienteResponse.java",
+    "pacote": "com.nexora.backend.rastreamento",
+    "linhas": 61,
+    "controller": false,
+    "service": false,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/rastreamento/RastreamentoController.java",
+    "pacote": "com.nexora.backend.rastreamento",
+    "linhas": 175,
+    "controller": true,
+    "service": false,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/rastreamento/RastreamentoInternoResponse.java",
+    "pacote": "com.nexora.backend.rastreamento",
+    "linhas": 93,
+    "controller": false,
+    "service": false,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/rastreamento/RastreamentoRepository.java",
+    "pacote": "com.nexora.backend.rastreamento",
+    "linhas": 26,
+    "controller": false,
+    "service": false,
+    "entity": false,
+    "repository": true
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/rastreamento/RastreamentoRequest.java",
+    "pacote": "com.nexora.backend.rastreamento",
+    "linhas": 68,
+    "controller": false,
+    "service": false,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/rastreamento/RastreamentoService.java",
+    "pacote": "com.nexora.backend.rastreamento",
+    "linhas": 287,
+    "controller": false,
+    "service": true,
+    "entity": false,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/setores/Setor.java",
+    "pacote": "com.nexora.backend.setores",
+    "linhas": 60,
+    "controller": false,
+    "service": false,
+    "entity": true,
+    "repository": false
+  },
+  {
+    "arquivo": "src/main/java/com/nexora/backend/setores/SetorRepository.java",
+    "pacote": "com.nexora.backend.setores",
+    "linhas": 16,
+    "controller": false,
+    "service": false,
+    "entity": false,
+    "repository": true
+  }
+]

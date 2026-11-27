@@ -1,0 +1,289 @@
+{
+  "data": "2026-11-18",
+  "fontesAntes": 199,
+  "fontesDepois": 199,
+  "movimentacoes": [
+    {
+      "antes": "src/main/java/com/nexora/backend/administrativo/setores/AdminSetorRequest.java",
+      "depois": "docs/historico/rascunhos/AdminSetorRequest.java.vazio.txt",
+      "motivo": "Arquivo vazio, sem classe ou código; preservado como rascunho."
+    },
+    {
+      "antes": "src/main/java/com/nexora/backend/cadastrocliente/CadastroClienteController.java",
+      "depois": "src/main/java/com/nexora/backend/cliente/cadastro/CadastroClienteController.java"
+    },
+    {
+      "antes": "src/main/java/com/nexora/backend/cadastrocliente/CadastroClienteRequest.java",
+      "depois": "src/main/java/com/nexora/backend/cliente/cadastro/CadastroClienteRequest.java"
+    },
+    {
+      "antes": "src/main/java/com/nexora/backend/cadastrocliente/CadastroClienteService.java",
+      "depois": "src/main/java/com/nexora/backend/cliente/cadastro/CadastroClienteService.java"
+    },
+    {
+      "antes": "src/main/java/com/nexora/backend/cadastrocliente/Cliente.java",
+      "depois": "src/main/java/com/nexora/backend/cliente/cadastro/Cliente.java"
+    },
+    {
+      "antes": "src/main/java/com/nexora/backend/cadastrocliente/ClienteRepository.java",
+      "depois": "src/main/java/com/nexora/backend/cliente/cadastro/ClienteRepository.java"
+    },
+    {
+      "antes": "src/main/java/com/nexora/backend/cadastromotorista/CadastroMotoristaController.java",
+      "depois": "src/main/java/com/nexora/backend/motorista/cadastro/CadastroMotoristaController.java"
+    },
+    {
+      "antes": "src/main/java/com/nexora/backend/cadastromotorista/CadastroMotoristaRepository.java",
+      "depois": "src/main/java/com/nexora/backend/motorista/cadastro/CadastroMotoristaRepository.java"
+    },
+    {
+      "antes": "src/main/java/com/nexora/backend/cadastromotorista/CadastroMotoristaRequest.java",
+      "depois": "src/main/java/com/nexora/backend/motorista/cadastro/CadastroMotoristaRequest.java"
+    },
+    {
+      "antes": "src/main/java/com/nexora/backend/cadastromotorista/CadastroMotoristaService.java",
+      "depois": "src/main/java/com/nexora/backend/motorista/cadastro/CadastroMotoristaService.java"
+    },
+    {
+      "antes": "src/main/java/com/nexora/backend/cadastromotorista/Motorista.java",
+      "depois": "src/main/java/com/nexora/backend/motorista/cadastro/Motorista.java"
+    },
+    {
+      "antes": "src/main/java/com/nexora/backend/controller/ComunicacaoCompatibilidadeController.java",
+      "depois": "src/main/java/com/nexora/backend/compartilhado/comunicacao/ComunicacaoCompatibilidadeController.java"
+    },
+    {
+      "antes": "src/main/java/com/nexora/backend/controller/PerfilAutenticadoController.java",
+      "depois": "src/main/java/com/nexora/backend/autenticacao/controller/PerfilAutenticadoController.java"
+    },
+    {
+      "antes": "src/main/java/com/nexora/backend/controller/UsuarioAuthController.java",
+      "depois": "src/main/java/com/nexora/backend/autenticacao/controller/UsuarioAuthController.java"
+    },
+    {
+      "antes": "src/main/java/com/nexora/backend/controller/VerificacaoController.java",
+      "depois": "src/main/java/com/nexora/backend/autenticacao/controller/VerificacaoController.java"
+    },
+    {
+      "antes": "src/main/java/com/nexora/backend/dto/LoginRequest.java",
+      "depois": "src/main/java/com/nexora/backend/autenticacao/dto/LoginRequest.java"
+    },
+    {
+      "antes": "src/main/java/com/nexora/backend/dto/VerificacaoComPinRequest.java",
+      "depois": "src/main/java/com/nexora/backend/autenticacao/dto/VerificacaoComPinRequest.java"
+    },
+    {
+      "antes": "src/main/java/com/nexora/backend/dto/VerificacaoUsuarioRequest.java",
+      "depois": "src/main/java/com/nexora/backend/autenticacao/dto/VerificacaoUsuarioRequest.java"
+    },
+    {
+      "antes": "src/main/java/com/nexora/backend/exception/GlobalExceptionHandler.java",
+      "depois": "src/main/java/com/nexora/backend/compartilhado/excecao/GlobalExceptionHandler.java"
+    },
+    {
+      "antes": "src/main/java/com/nexora/backend/financeiro/contabilidade/Estorno.java",
+      "depois": "src/main/java/com/nexora/backend/financeiro/estornos/Estorno.java"
+    },
+    {
+      "antes": "src/main/java/com/nexora/backend/financeiro/contabilidade/EstornoController.java",
+      "depois": "src/main/java/com/nexora/backend/financeiro/estornos/EstornoController.java"
+    },
+    {
+      "antes": "src/main/java/com/nexora/backend/financeiro/contabilidade/EstornoRepository.java",
+      "depois": "src/main/java/com/nexora/backend/financeiro/estornos/EstornoRepository.java"
+    },
+    {
+      "antes": "src/main/java/com/nexora/backend/financeiro/contabilidade/EstornoService.java",
+      "depois": "src/main/java/com/nexora/backend/financeiro/estornos/EstornoService.java"
+    },
+    {
+      "antes": "src/main/java/com/nexora/backend/financeiro/contabilidade/LancamentoFinanceiro.java",
+      "depois": "src/main/java/com/nexora/backend/financeiro/lancamentos/LancamentoFinanceiro.java"
+    },
+    {
+      "antes": "src/main/java/com/nexora/backend/financeiro/contabilidade/LancamentoFinanceiroRepository.java",
+      "depois": "src/main/java/com/nexora/backend/financeiro/lancamentos/LancamentoFinanceiroRepository.java"
+    },
+    {
+      "antes": "src/main/java/com/nexora/backend/financeiro/contabilidade/LancamentoFinanceiroService.java",
+      "depois": "src/main/java/com/nexora/backend/financeiro/lancamentos/LancamentoFinanceiroService.java"
+    },
+    {
+      "antes": "src/main/java/com/nexora/backend/financeiro/contabilidade/MensagemTicketFinanceiro.java",
+      "depois": "src/main/java/com/nexora/backend/financeiro/tickets/MensagemTicketFinanceiro.java"
+    },
+    {
+      "antes": "src/main/java/com/nexora/backend/financeiro/contabilidade/MensagemTicketFinanceiroRepository.java",
+      "depois": "src/main/java/com/nexora/backend/financeiro/tickets/MensagemTicketFinanceiroRepository.java"
+    },
+    {
+      "antes": "src/main/java/com/nexora/backend/financeiro/contabilidade/PainelFinanceiroController.java",
+      "depois": "src/main/java/com/nexora/backend/financeiro/painel/PainelFinanceiroController.java"
+    },
+    {
+      "antes": "src/main/java/com/nexora/backend/financeiro/contabilidade/PainelFinanceiroService.java",
+      "depois": "src/main/java/com/nexora/backend/financeiro/painel/PainelFinanceiroService.java"
+    },
+    {
+      "antes": "src/main/java/com/nexora/backend/financeiro/contabilidade/RelatoriosFinanceirosController.java",
+      "depois": "src/main/java/com/nexora/backend/financeiro/lancamentos/RelatoriosFinanceirosController.java"
+    },
+    {
+      "antes": "src/main/java/com/nexora/backend/financeiro/contabilidade/TicketFinanceiro.java",
+      "depois": "src/main/java/com/nexora/backend/financeiro/tickets/TicketFinanceiro.java"
+    },
+    {
+      "antes": "src/main/java/com/nexora/backend/financeiro/contabilidade/TicketFinanceiroController.java",
+      "depois": "src/main/java/com/nexora/backend/financeiro/tickets/TicketFinanceiroController.java"
+    },
+    {
+      "antes": "src/main/java/com/nexora/backend/financeiro/contabilidade/TicketFinanceiroRepository.java",
+      "depois": "src/main/java/com/nexora/backend/financeiro/tickets/TicketFinanceiroRepository.java"
+    },
+    {
+      "antes": "src/main/java/com/nexora/backend/financeiro/contabilidade/TicketFinanceiroService.java",
+      "depois": "src/main/java/com/nexora/backend/financeiro/tickets/TicketFinanceiroService.java"
+    },
+    {
+      "antes": "src/main/java/com/nexora/backend/model/CodigoVerificacao.java",
+      "depois": "src/main/java/com/nexora/backend/autenticacao/model/CodigoVerificacao.java"
+    },
+    {
+      "antes": "src/main/java/com/nexora/backend/model/PinSeguranca.java",
+      "depois": "src/main/java/com/nexora/backend/autenticacao/model/PinSeguranca.java"
+    },
+    {
+      "antes": "src/main/java/com/nexora/backend/model/TentativaVerificacao.java",
+      "depois": "src/main/java/com/nexora/backend/autenticacao/model/TentativaVerificacao.java"
+    },
+    {
+      "antes": "src/main/java/com/nexora/backend/model/UsuarioAuth.java",
+      "depois": "src/main/java/com/nexora/backend/autenticacao/model/UsuarioAuth.java"
+    },
+    {
+      "antes": "src/main/java/com/nexora/backend/motoristaservicos/MotoristaViagemController.java",
+      "depois": "src/main/java/com/nexora/backend/motorista/servicos/MotoristaViagemController.java"
+    },
+    {
+      "antes": "src/main/java/com/nexora/backend/motoristaservicos/MotoristaViagemService.java",
+      "depois": "src/main/java/com/nexora/backend/motorista/servicos/MotoristaViagemService.java"
+    },
+    {
+      "antes": "src/main/java/com/nexora/backend/motoristaservicos/Servicos.java",
+      "depois": "src/main/java/com/nexora/backend/motorista/servicos/Servicos.java"
+    },
+    {
+      "antes": "src/main/java/com/nexora/backend/motoristaservicos/ServicosController.java",
+      "depois": "src/main/java/com/nexora/backend/motorista/servicos/ServicosController.java"
+    },
+    {
+      "antes": "src/main/java/com/nexora/backend/motoristaservicos/ServicosRepository.java",
+      "depois": "src/main/java/com/nexora/backend/motorista/servicos/ServicosRepository.java"
+    },
+    {
+      "antes": "src/main/java/com/nexora/backend/motoristaservicos/ServicosRequest.java",
+      "depois": "src/main/java/com/nexora/backend/motorista/servicos/ServicosRequest.java"
+    },
+    {
+      "antes": "src/main/java/com/nexora/backend/motoristaservicos/ServicosResponse.java",
+      "depois": "src/main/java/com/nexora/backend/motorista/servicos/ServicosResponse.java"
+    },
+    {
+      "antes": "src/main/java/com/nexora/backend/motoristaservicos/ServicosService.java",
+      "depois": "src/main/java/com/nexora/backend/motorista/servicos/ServicosService.java"
+    },
+    {
+      "antes": "src/main/java/com/nexora/backend/motoristaservicos/ViagemResponse.java",
+      "depois": "src/main/java/com/nexora/backend/motorista/servicos/ViagemResponse.java"
+    },
+    {
+      "antes": "src/main/java/com/nexora/backend/repository/CodigoVerificacaoRepository.java",
+      "depois": "src/main/java/com/nexora/backend/autenticacao/repository/CodigoVerificacaoRepository.java"
+    },
+    {
+      "antes": "src/main/java/com/nexora/backend/repository/PinSegurancaRepository.java",
+      "depois": "src/main/java/com/nexora/backend/autenticacao/repository/PinSegurancaRepository.java"
+    },
+    {
+      "antes": "src/main/java/com/nexora/backend/repository/TentativaVerificacaoRepository.java",
+      "depois": "src/main/java/com/nexora/backend/autenticacao/repository/TentativaVerificacaoRepository.java"
+    },
+    {
+      "antes": "src/main/java/com/nexora/backend/repository/UsuarioAuthRepository.java",
+      "depois": "src/main/java/com/nexora/backend/autenticacao/repository/UsuarioAuthRepository.java"
+    },
+    {
+      "antes": "src/main/java/com/nexora/backend/security/JwtAuthenticationFilter.java",
+      "depois": "src/main/java/com/nexora/backend/autenticacao/seguranca/JwtAuthenticationFilter.java"
+    },
+    {
+      "antes": "src/main/java/com/nexora/backend/security/SetorAutenticadoService.java",
+      "depois": "src/main/java/com/nexora/backend/autenticacao/seguranca/SetorAutenticadoService.java"
+    },
+    {
+      "antes": "src/main/java/com/nexora/backend/service/CodigoVerificacaoService.java",
+      "depois": "src/main/java/com/nexora/backend/autenticacao/service/CodigoVerificacaoService.java"
+    },
+    {
+      "antes": "src/main/java/com/nexora/backend/service/EmailService.java",
+      "depois": "src/main/java/com/nexora/backend/infraestrutura/email/EmailService.java"
+    },
+    {
+      "antes": "src/main/java/com/nexora/backend/service/JwtService.java",
+      "depois": "src/main/java/com/nexora/backend/autenticacao/service/JwtService.java"
+    },
+    {
+      "antes": "src/main/java/com/nexora/backend/service/PinSegurancaService.java",
+      "depois": "src/main/java/com/nexora/backend/autenticacao/service/PinSegurancaService.java"
+    },
+    {
+      "antes": "src/main/java/com/nexora/backend/service/TentativaVerificacaoService.java",
+      "depois": "src/main/java/com/nexora/backend/autenticacao/service/TentativaVerificacaoService.java"
+    },
+    {
+      "antes": "src/main/java/com/nexora/backend/service/UsuarioAuthService.java",
+      "depois": "src/main/java/com/nexora/backend/autenticacao/service/UsuarioAuthService.java"
+    },
+    {
+      "antes": "src/main/java/com/nexora/backend/Setores/Setor.java",
+      "depois": "src/main/java/com/nexora/backend/setores/Setor.java"
+    },
+    {
+      "antes": "src/main/java/com/nexora/backend/Setores/SetorRepository.java",
+      "depois": "src/main/java/com/nexora/backend/setores/SetorRepository.java"
+    },
+    {
+      "antes": "src/main/java/com/nexora/backend/storage/LocalStorageService.java",
+      "depois": "src/main/java/com/nexora/backend/infraestrutura/armazenamento/LocalStorageService.java"
+    },
+    {
+      "antes": "src/main/java/com/nexora/backend/storage/StorageService.java",
+      "depois": "src/main/java/com/nexora/backend/infraestrutura/armazenamento/StorageService.java"
+    },
+    {
+      "antes": "src/test/java/com/nexora/backend/financeiro/contabilidade/PainelFinanceiroServiceTests.java",
+      "depois": "src/test/java/com/nexora/backend/financeiro/painel/PainelFinanceiroServiceTests.java"
+    },
+    {
+      "antes": "README-NEXORA.md",
+      "depois": "docs/historico/README-NEXORA-antes-organizacao.md"
+    },
+    {
+      "antes": "erro-backend.txt",
+      "depois": "docs/historico/logs/erro-backend.txt"
+    },
+    {
+      "antes": "erro-backend2.txt",
+      "depois": "docs/historico/logs/erro-backend2.txt"
+    },
+    {
+      "antes": "nexora-erro.txt",
+      "depois": "docs/historico/logs/nexora-erro.txt"
+    },
+    {
+      "antes": "HELP.md",
+      "depois": "docs/referencias/HELP-SpringBoot.md"
+    }
+  ],
+  "anotacoesPreservadas": true
+}

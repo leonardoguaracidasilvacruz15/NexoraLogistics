@@ -1,0 +1,102 @@
+# Arquivos da implementação
+
+- `src/main/java/com/nexora/backend/administrativo/auditoria/AuditoriaRepository.java` → `src/main/java/com/nexora/backend/administrativo/auditoria/AuditoriaRepository.java`
+- `src/main/java/com/nexora/backend/administrativo/indicadores/AdminIndicadoresService.java` → `src/main/java/com/nexora/backend/administrativo/indicadores/AdminIndicadoresService.java`
+- `src/main/java/com/nexora/backend/atendimento/AtendimentoRepository.java` → `src/main/java/com/nexora/backend/atendimento/AtendimentoRepository.java`
+- `src/main/java/com/nexora/backend/atendimento/AtendimentoResponse.java` → `src/main/java/com/nexora/backend/atendimento/AtendimentoResponse.java`
+- `src/main/java/com/nexora/backend/atendimento/AtendimentoService.java` → `src/main/java/com/nexora/backend/atendimento/AtendimentoService.java`
+- `src/main/java/com/nexora/backend/config/SecurityConfig.java` → `src/main/java/com/nexora/backend/config/SecurityConfig.java`
+- `src/main/java/com/nexora/backend/controller/UsuarioAuthController.java` → `src/main/java/com/nexora/backend/controller/UsuarioAuthController.java`
+- `src/main/java/com/nexora/backend/exception/GlobalExceptionHandler.java` → `src/main/java/com/nexora/backend/exception/GlobalExceptionHandler.java`
+- `src/main/java/com/nexora/backend/financeiro/FinanceiroClienteResponse.java` → `src/main/java/com/nexora/backend/financeiro/dto/FinanceiroClienteResponse.java`
+- `src/main/java/com/nexora/backend/financeiro/FinanceiroClientesController.java` → `src/main/java/com/nexora/backend/financeiro/controller/FinanceiroClientesController.java`
+- `src/main/java/com/nexora/backend/financeiro/FinanceiroClientesService.java` → `src/main/java/com/nexora/backend/financeiro/service/FinanceiroClientesService.java`
+- `src/main/java/com/nexora/backend/financeiro/FinanceiroController.java` → `src/main/java/com/nexora/backend/financeiro/controller/FinanceiroController.java`
+- `src/main/java/com/nexora/backend/financeiro/FinanceiroMotoristaResponse.java` → `src/main/java/com/nexora/backend/financeiro/dto/FinanceiroMotoristaResponse.java`
+- `src/main/java/com/nexora/backend/financeiro/FinanceiroMotoristasController.java` → `src/main/java/com/nexora/backend/financeiro/controller/FinanceiroMotoristasController.java`
+- `src/main/java/com/nexora/backend/financeiro/FinanceiroMotoristasService.java` → `src/main/java/com/nexora/backend/financeiro/service/FinanceiroMotoristasService.java`
+- `src/main/java/com/nexora/backend/financeiro/FinanceiroRequest.java` → `src/main/java/com/nexora/backend/financeiro/dto/FinanceiroRequest.java`
+- `src/main/java/com/nexora/backend/financeiro/FinanceiroResponse.java` → `src/main/java/com/nexora/backend/financeiro/dto/FinanceiroResponse.java`
+- `src/main/java/com/nexora/backend/financeiro/FinanceiroService.java` → `src/main/java/com/nexora/backend/financeiro/service/FinanceiroService.java`
+- `src/main/java/com/nexora/backend/fluxoservico/EtapaServicoService.java` → `src/main/java/com/nexora/backend/fluxoservico/EtapaServicoService.java`
+- `src/main/java/com/nexora/backend/operacional/OperacionalMonitoramentoController.java` → `src/main/java/com/nexora/backend/operacional/controller/OperacionalMonitoramentoController.java`
+- `src/main/java/com/nexora/backend/operacional/OperacionalMonitoramentoResponse.java` → `src/main/java/com/nexora/backend/operacional/dto/OperacionalMonitoramentoResponse.java`
+- `src/main/java/com/nexora/backend/operacional/OperacionalMonitoramentoService.java` → `src/main/java/com/nexora/backend/operacional/service/OperacionalMonitoramentoService.java`
+- `src/main/java/com/nexora/backend/operacional/OperacionalMotoristaResponse.java` → `src/main/java/com/nexora/backend/operacional/dto/OperacionalMotoristaResponse.java`
+- `src/main/java/com/nexora/backend/operacional/OperacionalMotoristasController.java` → `src/main/java/com/nexora/backend/operacional/controller/OperacionalMotoristasController.java`
+- `src/main/java/com/nexora/backend/operacional/OperacionalMotoristasService.java` → `src/main/java/com/nexora/backend/operacional/service/OperacionalMotoristasService.java`
+- `src/main/java/com/nexora/backend/operacional/OperacionalOcorrenciaRequest.java` → `src/main/java/com/nexora/backend/operacional/dto/OperacionalOcorrenciaRequest.java`
+- `src/main/java/com/nexora/backend/operacional/OperacionalOcorrenciaResponse.java` → `src/main/java/com/nexora/backend/operacional/dto/OperacionalOcorrenciaResponse.java`
+- `src/main/java/com/nexora/backend/operacional/OperacionalOcorrenciasController.java` → `src/main/java/com/nexora/backend/operacional/controller/OperacionalOcorrenciasController.java`
+- `src/main/java/com/nexora/backend/operacional/OperacionalOcorrenciasService.java` → `src/main/java/com/nexora/backend/operacional/service/OperacionalOcorrenciasService.java`
+- `src/main/java/com/nexora/backend/operacional/OperacionalReboqueRequest.java` → `src/main/java/com/nexora/backend/operacional/dto/OperacionalReboqueRequest.java`
+- `src/main/java/com/nexora/backend/operacional/OperacionalReboqueResponse.java` → `src/main/java/com/nexora/backend/operacional/dto/OperacionalReboqueResponse.java`
+- `src/main/java/com/nexora/backend/operacional/OperacionalReboquesController.java` → `src/main/java/com/nexora/backend/operacional/controller/OperacionalReboquesController.java`
+- `src/main/java/com/nexora/backend/operacional/OperacionalReboquesService.java` → `src/main/java/com/nexora/backend/operacional/service/OperacionalReboquesService.java`
+- `src/main/java/com/nexora/backend/operacional/OperacionalServicoResponse.java` → `src/main/java/com/nexora/backend/operacional/dto/OperacionalServicoResponse.java`
+- `src/main/java/com/nexora/backend/operacional/OperacionalServicosController.java` → `src/main/java/com/nexora/backend/operacional/controller/OperacionalServicosController.java`
+- `src/main/java/com/nexora/backend/operacional/OperacionalServicosService.java` → `src/main/java/com/nexora/backend/operacional/service/OperacionalServicosService.java`
+- `src/main/java/com/nexora/backend/operacional/OperacionalSetoresController.java` → `src/main/java/com/nexora/backend/operacional/controller/OperacionalSetoresController.java`
+- `src/main/java/com/nexora/backend/operacional/OperacionalSetoresService.java` → `src/main/java/com/nexora/backend/operacional/service/OperacionalSetoresService.java`
+- `src/main/java/com/nexora/backend/operacional/OperacionalSetorRequest.java` → `src/main/java/com/nexora/backend/operacional/dto/OperacionalSetorRequest.java`
+- `src/main/java/com/nexora/backend/operacional/OperacionalSetorResponse.java` → `src/main/java/com/nexora/backend/operacional/dto/OperacionalSetorResponse.java`
+- `src/main/java/com/nexora/backend/rastreamento/RastreamentoRepository.java` → `src/main/java/com/nexora/backend/rastreamento/RastreamentoRepository.java`
+- `src/main/java/com/nexora/backend/rastreamento/RastreamentoService.java` → `src/main/java/com/nexora/backend/rastreamento/RastreamentoService.java`
+- `src/test/java/com/nexora/backend/BackendApplicationTests.java` → `src/test/java/com/nexora/backend/BackendApplicationTests.java`
+
+## Arquivos Java novos
+
+- `src/main/java/com/nexora/backend/administrativo/controller/AdminOficiosController.java`
+- `src/main/java/com/nexora/backend/administrativo/dto/AdminOficioRequest.java`
+- `src/main/java/com/nexora/backend/administrativo/dto/AdminOficioResponse.java`
+- `src/main/java/com/nexora/backend/administrativo/service/AdminOficiosService.java`
+- `src/main/java/com/nexora/backend/central/controller/CentralClienteController.java`
+- `src/main/java/com/nexora/backend/central/controller/CentralMotoristaController.java`
+- `src/main/java/com/nexora/backend/central/controller/CentralOcorrenciasController.java`
+- `src/main/java/com/nexora/backend/central/controller/CentralOficiosController.java`
+- `src/main/java/com/nexora/backend/central/controller/CentralSetoresController.java`
+- `src/main/java/com/nexora/backend/central/dto/CentralClienteAtendimentoResponse.java`
+- `src/main/java/com/nexora/backend/central/dto/CentralClienteRespostaRequest.java`
+- `src/main/java/com/nexora/backend/central/dto/CentralMotoristaAtendimentoResponse.java`
+- `src/main/java/com/nexora/backend/central/dto/CentralMotoristaRespostaRequest.java`
+- `src/main/java/com/nexora/backend/central/dto/CentralOcorrenciaRequest.java`
+- `src/main/java/com/nexora/backend/central/dto/CentralOcorrenciaResponse.java`
+- `src/main/java/com/nexora/backend/central/dto/CentralOficioRequest.java`
+- `src/main/java/com/nexora/backend/central/dto/CentralOficioResponse.java`
+- `src/main/java/com/nexora/backend/central/dto/CentralSetorRequest.java`
+- `src/main/java/com/nexora/backend/central/dto/CentralSetorResponse.java`
+- `src/main/java/com/nexora/backend/central/service/CentralClienteService.java`
+- `src/main/java/com/nexora/backend/central/service/CentralMotoristaService.java`
+- `src/main/java/com/nexora/backend/central/service/CentralOcorrenciasService.java`
+- `src/main/java/com/nexora/backend/central/service/CentralOficiosService.java`
+- `src/main/java/com/nexora/backend/central/service/CentralSetoresService.java`
+- `src/main/java/com/nexora/backend/compartilhado/atendimento/AtendimentoEvento.java`
+- `src/main/java/com/nexora/backend/compartilhado/atendimento/AtendimentoEventoRepository.java`
+- `src/main/java/com/nexora/backend/compartilhado/oficio/Oficio.java`
+- `src/main/java/com/nexora/backend/compartilhado/oficio/OficioRepository.java`
+- `src/main/java/com/nexora/backend/controller/ComunicacaoCompatibilidadeController.java`
+- `src/main/java/com/nexora/backend/controller/PerfilAutenticadoController.java`
+- `src/main/java/com/nexora/backend/financeiro/controller/FinanceiroOficiosController.java`
+- `src/main/java/com/nexora/backend/financeiro/controller/FinanceiroSetoresController.java`
+- `src/main/java/com/nexora/backend/financeiro/dto/FinanceiroContratacaoResponse.java`
+- `src/main/java/com/nexora/backend/financeiro/dto/FinanceiroOficioRequest.java`
+- `src/main/java/com/nexora/backend/financeiro/dto/FinanceiroOficioResponse.java`
+- `src/main/java/com/nexora/backend/financeiro/dto/FinanceiroSetorRequest.java`
+- `src/main/java/com/nexora/backend/financeiro/dto/FinanceiroSetorResponse.java`
+- `src/main/java/com/nexora/backend/financeiro/service/FinanceiroOficiosService.java`
+- `src/main/java/com/nexora/backend/financeiro/service/FinanceiroSetoresService.java`
+- `src/main/java/com/nexora/backend/operacional/controller/OperacionalOficiosController.java`
+- `src/main/java/com/nexora/backend/operacional/dto/OperacionalOcorrenciaAcaoRequest.java`
+- `src/main/java/com/nexora/backend/operacional/dto/OperacionalOficioRequest.java`
+- `src/main/java/com/nexora/backend/operacional/dto/OperacionalOficioResponse.java`
+- `src/main/java/com/nexora/backend/operacional/service/OperacionalOficiosService.java`
+- `src/main/java/com/nexora/backend/security/SetorAutenticadoService.java`
+- `src/test/java/com/nexora/backend/NexoraIntegrationTests.java`
+
+## Outros arquivos
+
+- pom.xml: H2 apenas para testes e agente Mockito para JDK 21.
+- src/main/resources/application.properties: DDL e inicialização SQL desativados; limite multipart de 10 MB.
+- src/test/resources/application-test.properties: banco H2 em memória e chaves exclusivas de teste.
+- database/pendente-aprovacao/001-central-aditivo.sql: preparado e não executado.
+- README-NEXORA.md, docs/ENDPOINTS.md, CONFIGURACAO.env.example e iniciar.ps1.

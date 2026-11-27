@@ -1,0 +1,16 @@
+"use client";
+import Link from 'next/link';
+import dynamic from 'next/dynamic';
+import { useState } from 'react';
+import {useConsultaPeriodica} from '@/lib/useConsultaPeriodica';
+import type {Chamado} from '@/Componentes/PerfilMotorista/servicos/ReboquesMotorista';
+import { useConsulta } from '@/lib/useConsulta';
+import { Acompanhamento } from '@/lib/viagens';
+import PainelPagina,{Aviso,campo} from '@/Componentes/Interface/PainelPagina';
+const Mapa=dynamic(()=>import('@/Componentes/MapaMotorista/MapaMotorista'),{ssr:false,loading:()=> <p role="status">Carregando mapa…</p>});
+const MapaReboque=dynamic(()=>import('@/Componentes/MapaMotorista/MapaReboque'),{ssr:false,loading:()=> <p role="status">Carregando mapa do reboque…</p>});
+type Viagem={servicoId:number;status:string;origemCidade:string;destinoCidade:string};
+function Detalhe({id,onConcluir}:{id:number;onConcluir:(v:Acompanhamento)=>void}){const {data,erro}=useConsulta<Acompanhamento>(`/motorista/viagens/${id}/acompanhamento`);return erro?<Aviso>{erro}</Aviso>:data?<Mapa key={id} inicial={data} onConcluir={onConcluir}/>:<p role="status">Carregando acompanhamento…</p>;}
+export default function RotasMotorista(){const reboques=useConsultaPeriodica<{meus:Chamado[]}>("/motorista/reboques");const {data,erro}=useConsultaPeriodica<Viagem[]>('/motorista/viagens');const [concluida,setConcluida]=useState<Acompanhamento|null>(null);const [id,setId]=useState<number|null>(null);const lista=data?.filter(v=>['ACEITO','EM_VIAGEM'].includes(v.status)&&v.servicoId!==concluida?.servicoId)??[];const ativa=lista.find(v=>v.servicoId===id)??lista.find(v=>['ACEITO','EM_VIAGEM'].includes(v.status))??lista[0];
+return <PainelPagina titulo="Rotas e localização" descricao="Acompanhe automaticamente o percurso da coleta até a entrega." voltar="/PerfilMotorista">{concluida&&<section role="status" className="mb-5 rounded-2xl border border-emerald-200 bg-emerald-50 p-5 text-emerald-900"><h2 className="text-xl font-bold">✓ Viagem concluída</h2><p>{concluida.horarios.saidaDestino?new Date(concluida.horarios.saidaDestino).toLocaleString("pt-BR"):"Horário não registrado"}</p><Link className="mt-3 inline-block font-bold underline" href={`/PerfilMotorista/minhasViagens/${concluida.servicoId}`}>Ver detalhes no histórico</Link></section>}{erro&&<Aviso>{erro}</Aviso>}{reboques.erro&&<Aviso>{reboques.erro}</Aviso>}{(reboques.data?.meus??[]).filter(c=>["ACEITO","EM_ATENDIMENTO"].includes(c.status)).map(c=><MapaReboque key={c.id} chamado={c}/>)}{!data&&!erro?<p role="status">Consultando viagens…</p>:ativa?<section className="rounded-2xl bg-white p-5 shadow-sm"><label className="mb-5 block font-semibold">Viagem<select className={campo+' mt-2'} value={ativa.servicoId} onChange={e=>setId(Number(e.target.value))}>{lista.map(v=><option key={v.servicoId} value={v.servicoId}>Serviço #{v.servicoId} • {v.origemCidade} → {v.destinoCidade} • {v.status}</option>)}</select></label><Detalhe key={ativa.servicoId} id={ativa.servicoId} onConcluir={setConcluida}/></section>:!erro&&<p className="rounded-xl bg-white p-6">Nenhuma viagem de carga ativa. Os reboques aceitos aparecem acima. <Link className="font-bold text-blue-700 underline" href="/PerfilMotorista/minhasViagens">Consultar histórico de viagens</Link></p>}</PainelPagina>;
+}

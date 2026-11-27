@@ -1,0 +1,129 @@
+NEXORA — ANÁLISE E ORGANIZAÇÃO DO BACKEND
+Data: 23/11/2026
+Projeto: C:\Users\leosi\backend
+
+RESULTADO
+O projeto compilava e seus 70 testes existentes passavam antes da revisão.
+A estrutura por funcionalidade já era adequada e foi preservada.
+Foram preparados ajustes de configuração, privacidade de logs, proteção de
+armazenamento, documentação e testes. A validação final consta abaixo.
+
+ESCOPO E LIMITES
+Inventário de todos os 199 arquivos Java de produção: 42 controllers e 48 services.
+Revisão focal de autenticação/autorização, configurações, uploads, inicialização,
+tratamento de erros, consultas, fluxo financeiro e cobertura existente.
+Busca estática transversal de logs, SQL, transações, rotas e integrações.
+Isto não equivale a uma auditoria exaustiva de cada regra de negócio ou pentest.
+Não foram executados pagamentos reais, envio de e-mails, testes de carga,
+varredura atualizada de vulnerabilidades de dependências nem migrações.
+Os testes desta revisão usam H2; os testes PostgreSQL opt-in não foram executados.
+Nenhum SQL de alteração do banco foi aplicado.
+
+CORREÇÕES E ORGANIZAÇÃO APLICADAS
+1. JwtAuthenticationFilter reescrito de forma mais legível, mantendo consulta ao
+   usuário atual, verificação de conta ativa/bloqueada e perfil vindo do banco.
+   Removidos prints de e-mail, principal, autoridades e mensagens de exceção JWT.
+   JWT rejeitado só gera diagnóstico em DEBUG com o nome da classe da exceção.
+2. Removidos prints de depuração dos cadastros e atendimento do motorista,
+   incluindo conteúdo de solicitação e objeto de autenticação. Falha ao limpar
+   arquivo de um cadastro interrompido continua registrada com SLF4J em WARN.
+3. LocalStorageService normaliza e limita caminhos à pasta de uploads. Rejeita
+   caminhos absolutos, saída com '..', raiz da pasta e tipo de documento com
+   separadores. Valida usuário, tamanho, tipo e compatibilidade da extensão;
+   gera extensão padronizada e fecha o InputStream após copiar.
+4. Banco aceita NEXORA_DB_URL e NEXORA_DB_USER, mantendo os padrões locais.
+   JWT e Brevo aceitam nomes NEXORA_ e os nomes antigos; NEXORA_ tem prioridade.
+   Remetente e nome do e-mail podem ser definidos pelo ambiente.
+5. CORS configurável por NEXORA_CORS_ALLOWED_ORIGINS, separado por vírgulas.
+   O padrão permanece http://localhost:3000. Nenhum wildcard foi habilitado.
+6. pom.xml organizado e indentado. Comparação estrutural XML confirmou as
+   mesmas dependências, versões, escopos e configurações de plugins.
+7. Removido import Estorno não utilizado em LancamentoFinanceiroService.
+8. .gitignore passou a cobrir uploads, arquivos .env e logs locais. Isso não
+   remove dados já rastreados nem substitui revisão de credenciais antigas.
+9. Exemplo de configuração e README atualizados. O exemplo de ambiente não é
+   carregado automaticamente: variáveis precisam existir no processo.
+10. Inventário atualizado e mapa de responsabilidades criados em docs/analise/.
+    Classes, pacotes, endpoints, tabelas e contratos de resposta não foram
+    renomeados. As validações de upload ficam intencionalmente mais restritas.
+11. Iniciador ajustado para validar o mesmo segredo JWT escolhido pela aplicação
+    quando variáveis antigas e NEXORA_ coexistirem. A proteção contra abertura
+    duplicada, feita anteriormente, foi mantida.
+
+TESTES
+Base antes das mudanças: 70 testes, zero falhas e erros.
+Após as mudanças: 86 testes, zero falhas e erros.
+16 casos adicionados: 7 de autenticação, 7 de armazenamento e 2 de CORS.
+Autenticação: sem token, token inválido, conta ausente, ativa, inativa,
+bloqueada e sem perfil. Armazenamento: salvar/remover normalmente, cinco
+caminhos inválidos e rejeição de documento/extensão/usuário inválidos.
+CORS: preflight local permitido e origem estranha rejeitada.
+Os testes existentes também exercitam isolamento de setores e clientes,
+ofícios/anexos, pagamento, estorno, ordens de serviço, rastreamento, tickets,
+idempotência e reconciliação do painel financeiro.
+
+PENDÊNCIAS POR PRIORIDADE
+ALTA — Preparação para produção
+A. application.properties mantém segredo padrão de desenvolvimento em
+   nexora.fluxo.secret. Configurar NEXORA_FLUXO_SECRET de forma segura antes
+   de produção. EtapaServicoService usa esse segredo para assinar etapas;
+   trocar a chave requer avaliar etapas já persistidas e estratégia de rotação.
+   Não alterei a chave silenciosamente, pois poderia invalidar o fluxo existente.
+B. PagamentoSimuladoController está disponível no fluxo do cliente e modifica
+   estado financeiro como simulação. Estornos também têm regras específicas de
+   simulação. Antes de cobrar valores reais, separar ambiente simulado e gateway,
+   validar confirmação por webhook e bloquear simulação em produção.
+C. Uploads ainda confiam parcialmente no Content-Type informado pelo cliente.
+   Validar assinatura/conteúdo real e considerar análise antimalware. O serviço
+   de currículos já faz uma checagem básica de assinatura PDF, mas os serviços
+   de documentos e atendimentos não oferecem validação completa de conteúdo.
+   O bloqueio de caminhos aplicado é lexical; a pasta deve ficar sob controle
+   do processo, sem links simbólicos criados por usuários não confiáveis.
+
+MÉDIA — Robustez e manutenção
+D. Diversas listagens usam findAll e montam DTOs com buscas adicionais.
+   Exemplos: TicketFinanceiroService.resumo/nomeCliente, painel, clientes e
+   motoristas. Introduzir paginação e projeções/consultas agrupadas com contrato
+   combinado com o frontend. Não alego ganho de desempenho sem medição.
+E. UsuarioAuthController distingue usuário inexistente de senha inválida.
+   Isso pode facilitar descoberta de contas. Uniformizar resposta pública e
+   avaliar limites por IP/conta no login, reenvio e confirmação de códigos.
+   Há bloqueio por tentativas no código, mas isso não substitui limitação global.
+F. Fluxos de cadastro envolvem banco, arquivos e chamada de e-mail. Avaliar
+   compensação de arquivos em falha de commit e envio após commit/outbox.
+   A limpeza atual em catch não cobre necessariamente toda falha no commit.
+G. EmailService usa RestClient; não identifiquei configuração explícita de
+   timeout/retry para Brevo nesse serviço. Definir limites e política de falha
+   sem duplicar operações. Envio real não foi testado.
+H. SQLs existem em database com registros de aplicação; não foi encontrado
+   Flyway/Liquibase no pom. Planejar migrações versionadas com baseline do banco
+   existente, backups e validação. ddl-auto=none e sql.init.mode=never preservados.
+I. StorageService.gerarUrlTemporaria produz uma referência /api/arquivos/,
+   sem expiração nem assinatura implementada nesse método. Não encontrei um
+   controller mapeando essa rota no inventário atual. Confirmar consumo pelo
+   frontend e implementar download autenticado por proprietário quando necessário.
+J. Dependências: versões foram preservadas; não foi feita consulta externa a
+   avisos de segurança. A presença de AWS SDK S3 sem implementação S3 local
+   merece revisão antes de remover a dependência ou definir armazenamento futuro.
+
+BAIXA — Evolução
+K. Há estilos de formatação diferentes, comentários extensos e DTOs aninhados
+   em serviços financeiros. Adotar um formatador Java e extração gradual com
+   testes. Evitei renomear 199 arquivos ou mudar pacotes apenas por estética.
+L. LocalizacaoService reconhece áreas aproximadas fixas do RJ. Isso não é
+   geocodificação nacional; avaliar provedor se o produto precisar de outras áreas.
+M. Repasses a motoristas e origem do estorno pela Central permanecem decisões
+   de negócio já registradas no README. Não inventei regras para essas pendências.
+
+OPERAÇÃO
+Iniciar pela pasta backend:
+powershell -NoProfile -ExecutionPolicy Bypass -File .\iniciar.ps1
+O iniciador impede tentativa duplicada. Maven direto não tem essa proteção.
+Executar testes isolados: .\mvnw.cmd -o clean test
+HTTP 401 em rota protegida sem token é esperado e não valida todas as funções.
+Arquivo antigo de erro no terminal é histórico; cls limpa apenas a tela.
+
+RECUPERAÇÃO
+Backup dos arquivos anteriores preservado na pasta de trabalho desta revisão.
+Manifesto de alterações registra hashes e caminhos relativos para conferência.
+Não foi criado commit ou enviado código a serviço externo.

@@ -1,0 +1,46 @@
+{
+  "properties": [
+    {
+      "name": "brevo.api-key",
+      "type": "java.lang.String",
+      "description": "Chave de acesso ao Brevo, definida por variavel de ambiente."
+    },
+    {
+      "name": "brevo.sender-email",
+      "type": "java.lang.String",
+      "description": "Endereco do remetente verificado no Brevo."
+    },
+    {
+      "name": "brevo.sender-name",
+      "type": "java.lang.String",
+      "description": "Nome do remetente dos e-mails do Nexora."
+    },
+    {
+      "name": "jwt.secret",
+      "type": "java.lang.String",
+      "description": "Segredo de assinatura dos tokens JWT, com pelo menos 32 bytes."
+    },
+    {
+      "name": "nexora.fluxo.secret",
+      "type": "java.lang.String",
+      "description": "Segredo de assinatura das etapas do fluxo interno."
+    },
+    {
+      "name": "nexora.cors.allowed-origins",
+      "type": "java.util.List<java.lang.String>",
+      "description": "Origens do frontend permitidas pelo CORS, separadas por virgula."
+    },
+    {
+      "name": "nexora.upload.atendimentos-dir",
+      "type": "java.lang.String",
+      "description": "Diretorio de armazenamento dos anexos de atendimentos.",
+      "defaultValue": "uploads/atendimentos"
+    },
+    {
+      "name": "nexora.upload.candidatos-dir",
+      "type": "java.lang.String",
+      "description": "Diretorio de armazenamento dos curriculos de candidatos.",
+      "defaultValue": "uploads/candidatos"
+    }
+  ]
+}
